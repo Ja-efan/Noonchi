@@ -1,0 +1,12 @@
+⚠ Your login expires in 3 days · run /login to renew
+▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
+Settings  Status   Config   Usage   Stats
+Current session
+████                          ┃                    8% used
+Resets 3:50pm (Asia/Seoul) · 3h 3m of 5h
+Current week (all models)
+▌       ┃                                          1% used
+Resets Dec 20 at 9am (Asia/Seoul) · day 2 of 7
+Current week (Fable)
+┃                                          0% used
+Resets Dec 20 at 9am (Asia/Seoul)

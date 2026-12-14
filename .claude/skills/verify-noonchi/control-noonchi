@@ -111,8 +111,8 @@ cmd_set_claude() {
     local key="${pair%%=*}" value="${pair##*=}"
     case "$key" in
       note) printf 'Per-model breakdown unavailable (rate limited)\n' >> "$state/claude.txt" ;;
-      5h)   printf 'Current session\n██ %s%% used\nResets 3pm (Asia/Seoul)\n' "$value" >> "$state/claude.txt" ;;
-      week) printf 'Current week (all models)\n██ %s%% used\nResets Nov 8 at 9am (Asia/Seoul)\n' "$value" >> "$state/claude.txt" ;;
+      5h)   printf 'Current session\n██ %s%% used\nResets 3pm (Asia/Seoul) · 3h 3m of 5h\n' "$value" >> "$state/claude.txt" ;;
+      week) printf 'Current week (all models)\n██ %s%% used\nResets Nov 8 at 9am (Asia/Seoul) · day 2 of 7\n' "$value" >> "$state/claude.txt" ;;
       *)    printf 'Current week (%s)\n██ %s%% used\nResets Nov 8 at 9am (Asia/Seoul)\n' "$key" "$value" >> "$state/claude.txt" ;;
     esac
   done

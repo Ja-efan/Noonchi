@@ -66,6 +66,16 @@ final class RealOutputTests: XCTestCase {
         XCTAssertEqual(snap.modelLimits, [ModelLimit(name: "Fable", percent: 2, reset: "Nov 8 at 9am (Asia/Seoul)")])
         XCTAssertEqual(snap.plan, "Max")
     }
+
+    func testRealOutput2_1_345DropsProgressAfterReset() throws {
+        let url = try XCTUnwrap(Bundle.module.url(forResource: "real-2.1.345", withExtension: "txt", subdirectory: "Fixtures"))
+        let snap = UsageParser.parse(try String(contentsOf: url, encoding: .utf8))
+        XCTAssertEqual(snap.sessionPercent, 8)
+        XCTAssertEqual(snap.sessionReset, "3:50pm (Asia/Seoul)")
+        XCTAssertEqual(snap.weekPercent, 1)
+        XCTAssertEqual(snap.weekReset, "Dec 20 at 9am (Asia/Seoul)")
+        XCTAssertEqual(snap.modelLimits, [ModelLimit(name: "Fable", percent: 0, reset: "Dec 20 at 9am (Asia/Seoul)")])
+    }
 }
 
 final class ModelBreakdownTests: XCTestCase {

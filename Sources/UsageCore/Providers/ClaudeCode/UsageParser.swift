@@ -99,7 +99,10 @@ public enum UsageParser {
                 percent = Int(l[m].filter(\.isNumber))
             }
             if reset == nil, let m = l.range(of: "[Rr]esets?\\s+.*", options: .regularExpression) {
-                reset = String(l[m]).replacingOccurrences(of: "^[Rr]esets?\\s+", with: "", options: .regularExpression)
+                reset = String(l[m])
+                    .replacingOccurrences(of: "^[Rr]esets?\\s+", with: "", options: .regularExpression)
+                    // 2.1.345 adds progress: "3:50pm (Asia/Seoul) · 3h 3m of 5h".
+                    .replacingOccurrences(of: "\\s*·.*$", with: "", options: .regularExpression)
             }
         }
         return (percent, reset)
